@@ -1,0 +1,7 @@
+<h2>Student List</h2>
+<a href="/add_student/">Add Student</a>
+<ul>
+  {% for s in students %}
+  <li>{{ s.name }} ({{ s.roll_number }}) - {{ s.course }}</li>
+  {% endfor %}
+</ul>
